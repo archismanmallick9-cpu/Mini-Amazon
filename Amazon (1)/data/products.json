@@ -1,0 +1,50 @@
+[
+  {
+    "product_id": "P1001",
+    "name": "USB-C Cable",
+    "price": 9.99,
+    "stock": 30
+  },
+  {
+    "product_id": "P1002",
+    "name": "Wireless Mouse",
+    "price": 19.99,
+    "stock": 15
+  },
+  {
+    "product_id": "P1003",
+    "name": "Mechanical Keyboard",
+    "price": 59.99,
+    "stock": 8
+  },
+  {
+    "product_id": "P1004",
+    "name": "27-inch Monitor",
+    "price": 179.99,
+    "stock": 5
+  },
+  {
+    "product_id": "P1005",
+    "name": "Laptop Stand",
+    "price": 24.99,
+    "stock": 20
+  },
+  {
+    "product_id": "P1006",
+    "name": "Noise Cancelling Headphones",
+    "price": 89.99,
+    "stock": 12
+  },
+  {
+    "product_id": "P1007",
+    "name": "Webcam 1080p",
+    "price": 34.99,
+    "stock": 18
+  },
+  {
+    "product_id": "P1008",
+    "name": "Portable SSD 1TB",
+    "price": 99.99,
+    "stock": 10
+  }
+]
